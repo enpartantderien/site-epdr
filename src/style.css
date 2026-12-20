@@ -339,6 +339,66 @@ p {
   }
 }
 
+/* Client logos band */
+.logos {
+  overflow: hidden;
+  padding: 56px 0;
+  background: var(--bg);
+  border-top: 1px solid var(--line);
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+}
+
+.logos__title {
+  justify-content: center;
+  margin-bottom: 36px;
+  text-align: center;
+}
+
+.logos__row + .logos__row {
+  margin-top: 40px;
+}
+
+.logos__track {
+  display: flex;
+  width: max-content;
+  align-items: center;
+  animation: marquee 70s linear infinite;
+}
+
+.logos__row--reverse .logos__track {
+  animation-direction: reverse;
+  animation-duration: 80s;
+}
+
+.logos__img {
+  flex: none;
+  height: 64px;
+  width: auto;
+  margin-right: 88px;
+  opacity: 0.75;
+  transition: opacity 0.3s ease;
+}
+
+.logos__img--wide {
+  height: 46px;
+}
+
+.logos__img:hover {
+  opacity: 1;
+}
+
+@media (max-width: 860px) {
+  .logos__img {
+    height: 48px;
+    margin-right: 56px;
+  }
+
+  .logos__img--wide {
+    height: 34px;
+  }
+}
+
 /* Offers */
 .offers {
   display: grid;
@@ -1049,7 +1109,8 @@ button.brand__visual:focus-visible {
   }
 
   .reveal,
-  .marquee__track {
+  .marquee__track,
+  .logos__track {
     animation: none;
   }
 
