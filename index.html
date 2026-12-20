@@ -161,7 +161,7 @@
 
       <div class="brands">
         <article class="brand">
-          <div class="brand__visual brand__visual--asae"><img src="/images/logo-asae.png" alt="Logo du Centre médical ASAE" loading="lazy"></div>
+          <button class="brand__visual brand__visual--asae" type="button" data-gallery="gallery-asae" aria-label="Voir les réels du Centre ASAE"><img src="/images/logo-asae.png" alt="Logo du Centre médical ASAE" loading="lazy"><span class="brand__more">Voir les 4 réels <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4v16l13-8z"/></svg></span></button>
           <h3 class="brand__name">Centre ASAE</h3>
           <div class="brand__stats">
             <div class="stat"><p class="stat__value">+30K</p><p class="stat__label">vues</p></div>
@@ -179,7 +179,7 @@
           </div>
         </article>
         <article class="brand">
-          <div class="brand__visual brand__visual--myikki"><img src="/images/logo-myikki.png" alt="Logo MyIkki" loading="lazy"></div>
+          <button class="brand__visual brand__visual--myikki" type="button" data-gallery="gallery-myikki" aria-label="Voir les réels MyIkki"><img src="/images/logo-myikki.png" alt="Logo MyIkki" loading="lazy"><span class="brand__more">Voir les 5 réels <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4v16l13-8z"/></svg></span></button>
           <h3 class="brand__name">MyIkki</h3>
         </article>
       </div>
@@ -265,6 +265,33 @@
     </nav>
   </div>
 </footer>
+
+<dialog class="gallery" id="gallery-asae" aria-labelledby="gallery-asae-title">
+  <div class="gallery__head">
+    <div><p class="eyebrow">Réalisations</p><h2 class="gallery__title" id="gallery-asae-title">Centre ASAE</h2></div>
+    <button class="gallery__close" type="button" aria-label="Fermer"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  </div>
+  <div class="gallery__grid">
+      <button class="reel" type="button" data-video="/videos/marques/asae-1.mp4" aria-label="Lire le réel 1 Centre ASAE"><img src="/covers/marques/asae-1.jpg" alt="" loading="lazy"><span class="reel__play" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="#fff"><path d="M7 4v16l13-8z"/></svg></span></button>
+      <button class="reel" type="button" data-video="/videos/marques/asae-2.mp4" data-wide aria-label="Lire le réel 2 Centre ASAE"><img src="/covers/marques/asae-2.jpg" alt="" loading="lazy"><span class="reel__play" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="#fff"><path d="M7 4v16l13-8z"/></svg></span></button>
+      <button class="reel" type="button" data-video="/videos/marques/asae-3.mp4" data-wide aria-label="Lire le réel 3 Centre ASAE"><img src="/covers/marques/asae-3.jpg" alt="" loading="lazy"><span class="reel__play" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="#fff"><path d="M7 4v16l13-8z"/></svg></span></button>
+      <button class="reel" type="button" data-video="/videos/marques/asae-4.mp4" aria-label="Lire le réel 4 Centre ASAE"><img src="/covers/marques/asae-4.jpg" alt="" loading="lazy"><span class="reel__play" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="#fff"><path d="M7 4v16l13-8z"/></svg></span></button>
+  </div>
+</dialog>
+
+<dialog class="gallery" id="gallery-myikki" aria-labelledby="gallery-myikki-title">
+  <div class="gallery__head">
+    <div><p class="eyebrow">Réalisations</p><h2 class="gallery__title" id="gallery-myikki-title">MyIkki</h2></div>
+    <button class="gallery__close" type="button" aria-label="Fermer"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  </div>
+  <div class="gallery__grid">
+      <button class="reel" type="button" data-video="/videos/marques/myikki-1.mp4" aria-label="Lire le réel 1 MyIkki"><img src="/covers/marques/myikki-1.jpg" alt="" loading="lazy"><span class="reel__play" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="#fff"><path d="M7 4v16l13-8z"/></svg></span></button>
+      <button class="reel" type="button" data-video="/videos/marques/myikki-2.mp4" aria-label="Lire le réel 2 MyIkki"><img src="/covers/marques/myikki-2.jpg" alt="" loading="lazy"><span class="reel__play" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="#fff"><path d="M7 4v16l13-8z"/></svg></span></button>
+      <button class="reel" type="button" data-video="/videos/marques/myikki-3.mp4" aria-label="Lire le réel 3 MyIkki"><img src="/covers/marques/myikki-3.jpg" alt="" loading="lazy"><span class="reel__play" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="#fff"><path d="M7 4v16l13-8z"/></svg></span></button>
+      <button class="reel" type="button" data-video="/videos/marques/myikki-4.mp4" aria-label="Lire le réel 4 MyIkki"><img src="/covers/marques/myikki-4.jpg" alt="" loading="lazy"><span class="reel__play" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="#fff"><path d="M7 4v16l13-8z"/></svg></span></button>
+      <button class="reel" type="button" data-video="/videos/marques/myikki-5.mp4" aria-label="Lire le réel 5 MyIkki"><img src="/covers/marques/myikki-5.jpg" alt="" loading="lazy"><span class="reel__play" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="#fff"><path d="M7 4v16l13-8z"/></svg></span></button>
+  </div>
+</dialog>
 
 <dialog class="player" id="player" aria-label="Lecture du réel">
   <video id="player-video" controls playsinline preload="none"></video>

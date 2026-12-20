@@ -482,9 +482,44 @@ p {
 
 .brand__visual {
   position: relative;
+  display: block;
+  width: 100%;
   aspect-ratio: 4 / 5;
+  padding: 0;
+  border: none;
   border-radius: var(--radius);
   overflow: hidden;
+}
+
+button.brand__visual {
+  cursor: pointer;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+button.brand__visual:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 40px rgba(160, 76, 238, 0.25);
+}
+
+button.brand__visual:focus-visible {
+  outline: 2px solid var(--lavender);
+  outline-offset: 3px;
+}
+
+.brand__more {
+  position: absolute;
+  left: 16px;
+  bottom: 16px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border-radius: 999px;
+  background: var(--mauve-btn);
+  color: #fff;
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 600;
 }
 
 .brand__visual img {
@@ -671,6 +706,61 @@ p {
   outline-offset: 3px;
 }
 
+/* Brand gallery */
+.gallery {
+  width: min(1000px, 94vw);
+  max-height: 90vh;
+  padding: 28px;
+  border: 1px solid rgba(233, 221, 255, 0.08);
+  border-radius: 28px;
+  background: var(--bg-alt);
+  color: var(--text);
+  overflow-y: auto;
+}
+
+.gallery::backdrop {
+  background: rgba(6, 3, 10, 0.85);
+  backdrop-filter: blur(6px);
+}
+
+.gallery__head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.gallery__title {
+  font-family: var(--font-display);
+  font-size: clamp(28px, 4vw, 40px);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
+.gallery__close {
+  flex: none;
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  border: none;
+  background: var(--lavender);
+  color: var(--bg);
+  cursor: pointer;
+}
+
+.gallery__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 12px;
+}
+
+.gallery__grid .reel {
+  width: 100%;
+}
+
 /* Video modal */
 .player {
   width: min(420px, 92vw);
@@ -694,6 +784,14 @@ p {
   border-radius: 22px;
   background: #000;
   object-fit: contain;
+}
+
+.player--wide {
+  width: min(960px, 94vw);
+}
+
+.player--wide video {
+  aspect-ratio: 16 / 9;
 }
 
 .player__close {
@@ -957,5 +1055,11 @@ p {
 
   .reel img {
     transition: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .gallery {
+    padding: 20px;
   }
 }
