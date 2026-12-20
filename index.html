@@ -1,89 +1,278 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>En partant de rien CM - Production Digitale & Community Management</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-    <style>
-        body {
-            font-family: 'Inter', sans-serif;
-            -webkit-font-smoothing: antialiased;
-            background-color: #000000;
-            color: #ffffff;
-            overflow-x: hidden;
-        }
-        .cinema-glass {
-            background-color: #000000;
-        }
-        .accent-text {
-            color: #8b5cf6;
-        }
-        .accent-bg {
-            background-color: #8b5cf6;
-        }
-        .hero-title {
-            letter-spacing: -0.05em;
-            line-height: 0.9;
-        }
-        @keyframes reveal {
-            from { opacity: 0; transform: translateY(20px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-        .animate-reveal { animation: reveal 1s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
-        
-        .service-card {
-            background: #000000;
-            border: 1px solid rgba(255, 255, 255, 0.05);
-            transition: all 0.4s ease;
-        }
-        .service-card:hover {
-            border-color: #8b5cf6;
-            transform: translateY(-5px);
-        }
-
-        /* Custom Scrollbar */
-        ::-webkit-scrollbar {
-            width: 8px;
-        }
-        ::-webkit-scrollbar-track {
-            background: #000000;
-        }
-        ::-webkit-scrollbar-thumb {
-            background: #1a1a1a;
-            border-radius: 10px;
-        }
-        ::-webkit-scrollbar-thumb:hover {
-            background: #8b5cf6;
-        }
-
-        @keyframes float {
-            0% { transform: translateY(0px); }
-            50% { transform: translateY(-10px); }
-            100% { transform: translateY(0px); }
-        }
-        .animate-float {
-            animation: float 6s ease-in-out infinite;
-        }
-    </style>
-<script type="importmap">
-{
-  "imports": {
-    "react/": "https://esm.sh/react@^19.2.3/",
-    "react": "https://esm.sh/react@^19.2.3",
-    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
-    "@google/genai": "https://esm.sh/@google/genai@^1.38.0"
-  }
-}
-</script>
-<link rel="stylesheet" href="/index.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>En partant de rien · Community management &amp; création de contenu</title>
+  <meta name="description" content="Studio de community management et de création de contenu : réels, vidéos promotionnelles et gestion de vos réseaux sociaux. Parlons de votre projet.">
+  <meta name="theme-color" content="#0b0712">
+  <link rel="canonical" href="https://enpartantderien.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="En partant de rien · Community management &amp; création de contenu">
+  <meta property="og:description" content="Réels, vidéos promotionnelles et community management. Parlons de votre projet.">
+  <meta property="og:url" content="https://enpartantderien.com/">
+  <meta property="og:image" content="https://enpartantderien.com/images/equipe.jpg">
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&amp;family=Instrument+Serif:ital@1&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/src/style.css">
 </head>
 <body>
-    <div id="root"></div>
-<script type="module" src="/index.tsx"></script>
+
+<header class="header">
+  <div class="container header__inner">
+    <a class="header__logo" href="#top" aria-label="En partant de rien, accueil">
+      <img src="/images/logo-epdr.png" alt="En partant de rien" width="101" height="32">
+    </a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="#services">Services</a>
+      <a href="#methode">Méthode</a>
+      <a href="#realisations">Réalisations</a>
+      <a href="#equipe">Équipe</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn--primary btn--small" href="mailto:enpartantderien@gmail.com">Démarrer</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="hero__glow" aria-hidden="true"></div>
+    <div class="container hero__content">
+      <p class="eyebrow reveal">Community management &amp; création</p>
+      <h1 class="hero__title reveal">Le studio qui fait <span class="serif">vibrer</span> vos réseaux, en partant de rien.</h1>
+      <p class="hero__lead reveal">De la stratégie éditoriale à la création de contenu, nous bâtissons une communauté engagée autour de vos valeurs.</p>
+      <div class="hero__actions reveal">
+        <a class="btn btn--primary" href="mailto:enpartantderien@gmail.com">Démarrer un projet <span aria-hidden="true">→</span></a>
+        <a class="btn btn--ghost" href="https://www.instagram.com/en_partant_de_rien/" target="_blank" rel="noopener">
+          <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+          Voir notre Instagram
+        </a>
+      </div>
+      <div class="hero__badges reveal">
+        <span>Stratégie sur mesure</span>
+        <span>Photo, vidéo &amp; Reels</span>
+        <span>Contact par mail ou Instagram</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="marquee" aria-label="Chiffres clés">
+    <div class="marquee__track">
+      <div class="marquee__item"><span class="marquee__value">+18</span><span class="marquee__label">marques<br>accompagnées</span></div>
+      <div class="marquee__item"><span class="marquee__value">+176</span><span class="marquee__label">contenus<br>produits</span></div>
+      <div class="marquee__item"><span class="marquee__value">+3,2M</span><span class="marquee__label">vues<br>générées</span></div>
+      <div class="marquee__item"><span class="marquee__value serif">Des communautés</span><span class="marquee__label">qui<br>s'engagent</span></div>
+      <div class="marquee__item" aria-hidden="true"><span class="marquee__value">+18</span><span class="marquee__label">marques<br>accompagnées</span></div>
+      <div class="marquee__item" aria-hidden="true"><span class="marquee__value">+176</span><span class="marquee__label">contenus<br>produits</span></div>
+      <div class="marquee__item" aria-hidden="true"><span class="marquee__value">+3,2M</span><span class="marquee__label">vues<br>générées</span></div>
+      <div class="marquee__item" aria-hidden="true"><span class="marquee__value serif">Des communautés</span><span class="marquee__label">qui<br>s'engagent</span></div>
+    </div>
+  </section>
+
+  <section class="section" id="services">
+    <div class="container">
+      <p class="eyebrow">Nos solutions</p>
+      <h2 class="section__title">Trois façons de <span class="serif">faire décoller</span> votre image.</h2>
+      <p class="section__lead">Une prestation ponctuelle ou un accompagnement complet : choisissez la formule qui vous ressemble, on en parle ensemble.</p>
+
+      <div class="offers">
+        <article class="offer">
+          <p class="offer__kicker">Réels one-shot</p>
+          <h3 class="offer__name">Le Labo</h3>
+          <p class="offer__desc">Je viens, je filme, je monte. Une solution simple et efficace pour ceux qui savent où ils vont.</p>
+          <ul class="offer__list">
+            <li>5 réels de moins d'une minute</li>
+            <li>Montage sobre, sous-titres et musique, idéal pour le face caméra</li>
+            <li>1 caméra et 1 micro</li>
+            <li>Session de tournage de 2h</li>
+            <li>Deux modifications par réel</li>
+          </ul>
+          <p class="offer__options">En option : drone, deuxième caméra, montage avancé, publicité ads.</p>
+          <a class="btn btn--ghost btn--block" href="mailto:enpartantderien@gmail.com?subject=Le%20Labo">Lancer le Labo</a>
+        </article>
+
+        <article class="offer offer--featured">
+          <p class="offer__badge">La plus complète</p>
+          <p class="offer__kicker">Community management</p>
+          <h3 class="offer__name">L'Empire</h3>
+          <p class="offer__desc">Le pilotage complet de votre présence digitale, chaque mois. Nous ne postons pas, nous bâtissons votre autorité.</p>
+          <ul class="offer__list">
+            <li>Stratégie de communication 100 % personnalisée</li>
+            <li>Session de tournage de 2h, 1 caméra et 1 micro</li>
+            <li>Montage sobre, sous-titres et musique</li>
+            <li>Publication programmée sur Instagram et Facebook : 1 réel et 1 post par semaine</li>
+            <li>Reporting mensuel des performances</li>
+            <li>Deux modifications par réel</li>
+          </ul>
+          <p class="offer__options">En option : drone, deuxième caméra, autres plateformes, plus de réels ou de posts, publicité ads.</p>
+          <a class="btn btn--primary btn--block" href="mailto:enpartantderien@gmail.com?subject=L'Empire">Bâtir mon empire</a>
+        </article>
+
+        <article class="offer">
+          <p class="offer__kicker">Vidéo promotionnelle</p>
+          <h3 class="offer__name">La Promo</h3>
+          <p class="offer__desc">Un événement, un lancement, un moment à marquer ? On vient, on filme, on monte une vidéo de haute qualité.</p>
+          <ul class="offer__list">
+            <li>1 vidéo jusqu'à 3 min</li>
+            <li>Montage soigné : effets sonores, musique et sous-titres</li>
+            <li>Session de tournage de 2h</li>
+            <li>Deux modifications</li>
+          </ul>
+          <p class="offer__options">En option : drone, deuxième caméra, publicité ads.</p>
+          <a class="btn btn--ghost btn--block" href="mailto:enpartantderien@gmail.com?subject=La%20Promo">Lancer ma vidéo</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--alt" id="methode">
+    <div class="container">
+      <p class="eyebrow">Notre méthode</p>
+      <h2 class="section__title" style="margin-bottom: 64px">Vos objectifs. <span class="serif">Notre exécution.</span></h2>
+      <div class="steps">
+        <div class="step">
+          <p class="step__num">01</p>
+          <h3 class="step__title">On échange</h3>
+          <p class="step__text">Un mail ou un message Instagram suffit. On parle de votre projet, de vos objectifs et on choisit ensemble la formule qui vous convient.</p>
+        </div>
+        <div class="step">
+          <p class="step__num">02</p>
+          <h3 class="step__title">On prépare le tournage</h3>
+          <p class="step__text">On définit le message, le style et le lieu, puis on fixe la date de tournage. Avec L'Empire, on construit aussi votre stratégie de communication.</p>
+        </div>
+        <div class="step">
+          <p class="step__num">03</p>
+          <h3 class="step__title">On tourne, on monte, on livre</h3>
+          <p class="step__text">Vous recevez vos vidéos prêtes à publier, avec deux modifications incluses. Avec L'Empire, on s'occupe aussi de la publication et du suivi chaque mois.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="realisations">
+    <div class="container">
+      <p class="eyebrow">Réalisations</p>
+      <h2 class="section__title">Des projets qui font <span class="serif">parler d'eux.</span></h2>
+      <p class="section__lead">Des marques qui nous font confiance au quotidien, et des indépendants de tous horizons pour qui on a créé des réels qui performent.</p>
+
+      <div class="brands">
+        <article class="brand">
+          <div class="brand__visual brand__visual--asae"><img src="/images/logo-asae.png" alt="Logo du Centre médical ASAE" loading="lazy"></div>
+          <h3 class="brand__name">Centre ASAE</h3>
+          <div class="brand__stats">
+            <div class="stat"><p class="stat__value">+30K</p><p class="stat__label">vues</p></div>
+            <div class="stat"><p class="stat__value">+300</p><p class="stat__label">j'aime</p></div>
+            <div class="stat"><p class="stat__value stat__value--accent">+200</p><p class="stat__label">abonnés</p></div>
+          </div>
+        </article>
+        <article class="brand">
+          <div class="brand__visual brand__visual--grao"><img src="/images/logo-he-grao.jpg" alt="Logo He Grão by BizzyWorld" loading="lazy"></div>
+          <h3 class="brand__name">He Grão</h3>
+          <div class="brand__stats">
+            <div class="stat"><p class="stat__value">+7K</p><p class="stat__label">vues</p></div>
+            <div class="stat"><p class="stat__value">+170</p><p class="stat__label">j'aime</p></div>
+            <div class="stat"><p class="stat__value stat__value--accent">+120</p><p class="stat__label">abonnés</p></div>
+          </div>
+        </article>
+        <article class="brand">
+          <div class="brand__visual brand__visual--myikki"><img src="/images/logo-myikki.png" alt="Logo MyIkki" loading="lazy"></div>
+          <h3 class="brand__name">MyIkki</h3>
+        </article>
+      </div>
+
+      <div class="reels-head">
+        <h3 class="reels-head__title">Ils ont aussi leur <span class="serif">réel signé EPDR.</span></h3>
+        <p class="reels-head__text">Salles de sport, clubs, coffee shops, restaurateurs, événements, immobilier… Un réel suffit pour faire la différence.</p>
+      </div>
+
+      <div class="chips" role="group" aria-label="Filtrer les réels par domaine">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">Tous</button>
+        <button class="chip" type="button" data-filter="sport" aria-pressed="false">Sport</button>
+        <button class="chip" type="button" data-filter="coffee" aria-pressed="false">Coffee shop</button>
+        <button class="chip" type="button" data-filter="resto" aria-pressed="false">Restauration</button>
+        <button class="chip" type="button" data-filter="event" aria-pressed="false">Événement</button>
+        <button class="chip" type="button" data-filter="immo" aria-pressed="false">Immobilier</button>
+      </div>
+
+      <div class="reels" id="reels">
+        <button class="reel" type="button" data-cat="sport" data-video="/videos/foot-flenu.mp4" aria-label="Lire le réel Foot Flénu"><img src="/covers/foot-flenu.jpg" alt="" loading="lazy"><span class="reel__play" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="#fff"><path d="M7 4v16l13-8z"/></svg></span></button>
+        <button class="reel" type="button" data-cat="coffee" data-video="/videos/melho-cake.mp4" aria-label="Lire le réel Melho Cake"><img src="/covers/melho-cake.jpg" alt="" loading="lazy"><span class="reel__play" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="#fff"><path d="M7 4v16l13-8z"/></svg></span></button>
+        <button class="reel" type="button" data-cat="sport" data-video="/videos/boxe.mp4" aria-label="Lire le réel du gala de boxe"><img src="/covers/boxe.jpg" alt="" loading="lazy"><span class="reel__play" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="#fff"><path d="M7 4v16l13-8z"/></svg></span></button>
+        <button class="reel" type="button" data-cat="resto" data-video="/videos/pizzeria.mp4" aria-label="Lire le réel de la pizzeria"><img src="/covers/pizzeria.jpg" alt="" loading="lazy"><span class="reel__play" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="#fff"><path d="M7 4v16l13-8z"/></svg></span></button>
+        <button class="reel" type="button" data-cat="sport" data-video="/videos/mind-athletics.mp4" aria-label="Lire le réel Mind Athletics"><img src="/covers/mind-athletics.jpg" alt="" loading="lazy"><span class="reel__play" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="#fff"><path d="M7 4v16l13-8z"/></svg></span></button>
+        <button class="reel" type="button" data-cat="sport" data-video="/videos/aura-pilate.mp4" aria-label="Lire le réel backstage Aura Pilate"><img src="/covers/aura-pilate.jpg" alt="" loading="lazy"><span class="reel__play" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="#fff"><path d="M7 4v16l13-8z"/></svg></span></button>
+        <button class="reel" type="button" data-cat="sport" data-video="/videos/bodymind.mp4" aria-label="Lire le réel BodyMind"><img src="/covers/bodymind.jpg" alt="" loading="lazy"><span class="reel__play" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="#fff"><path d="M7 4v16l13-8z"/></svg></span></button>
+        <button class="reel" type="button" data-cat="event" data-video="/videos/festival.mp4" aria-label="Lire le réel du festival"><img src="/covers/festival.jpg" alt="" loading="lazy"><span class="reel__play" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="#fff"><path d="M7 4v16l13-8z"/></svg></span></button>
+        <button class="reel" type="button" data-cat="immo" data-video="/videos/immobilier.mp4" aria-label="Lire le réel de l'entrepreneur immobilier"><img src="/covers/immobilier.jpg" alt="" loading="lazy"><span class="reel__play" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="#fff"><path d="M7 4v16l13-8z"/></svg></span></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--alt" id="equipe">
+    <div class="container">
+      <p class="eyebrow">L'équipe</p>
+      <h2 class="section__title" style="margin-bottom: 56px">Deux passionnés, <span class="serif">un seul objectif.</span></h2>
+      <div class="team">
+        <div class="team__photo"><img src="/images/equipe.jpg" alt="Matteo et Thomas, l'équipe En partant de rien" loading="lazy"></div>
+        <div class="team__body">
+          <p class="team__intro">En partant de rien est né de la rencontre entre deux expertises : l'art de l'image et la puissance du mouvement. Ensemble, on bâtit des identités qui marquent les esprits.</p>
+          <div class="member">
+            <p class="member__role">Motion &amp; stratégie</p>
+            <h3 class="member__name">Matteo</h3>
+            <p class="member__text">Montage vidéo, Reels et stratégie globale pour transformer votre visibilité en résultats.</p>
+          </div>
+          <div class="member">
+            <p class="member__role">Identité &amp; storytelling</p>
+            <h3 class="member__name">Thomas</h3>
+            <p class="member__text">Charte graphique, rédaction et storytelling pour donner une âme à votre marque.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="contact__glow" aria-hidden="true"></div>
+    <div class="container contact__content">
+      <h2 class="contact__title">Construisons votre marque, <span class="serif">dès aujourd'hui.</span></h2>
+      <p class="contact__text">Écrivez-nous par mail ou sur Instagram. On vous répond pour parler de votre projet.</p>
+      <div class="contact__actions">
+        <a class="btn btn--primary" href="mailto:enpartantderien@gmail.com">
+          <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          enpartantderien@gmail.com
+        </a>
+        <a class="btn btn--ghost" href="https://www.instagram.com/en_partant_de_rien/" target="_blank" rel="noopener">
+          <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+          @en_partant_de_rien
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <img src="/images/logo-epdr.png" alt="En partant de rien" width="82" height="26" loading="lazy">
+    <p>© <span id="year">2026</span> En partant de rien</p>
+    <nav class="footer__links" aria-label="Informations légales">
+      <a href="/mentions-legales.html">Mentions légales</a>
+      <a href="/confidentialite.html">Confidentialité</a>
+    </nav>
+  </div>
+</footer>
+
+<dialog class="player" id="player" aria-label="Lecture du réel">
+  <video id="player-video" controls playsinline preload="none"></video>
+  <button class="player__close" type="button" id="player-close" aria-label="Fermer la vidéo">
+    <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>
+  </button>
+</dialog>
+
+<script type="module" src="/src/main.js"></script>
 </body>
 </html>
